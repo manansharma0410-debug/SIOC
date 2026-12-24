@@ -1,0 +1,17 @@
+{
+  "appId": "com.shridhar.institute",
+  "appName": "Shridhar Institute",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#0B2545",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_sic",
+      "iconColor": "#C9A227"
+    },
+    "StatusBar": {
+      "backgroundColor": "#0B2545",
+      "style": "LIGHT"
+    }
+  }
+}
